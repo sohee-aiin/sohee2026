@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>2026 LG헬로비전 송년회 초대장</title>
+<meta name="description" content="2026년 12월 17일(목) 오후 6시, 모담 라피아노 삼송직영점에서 만나요.">
+<meta property="og:title" content="2026 LG헬로비전 송년회 초대장">
+<meta property="og:description" content="2026년 12월 17일(목) 오후 6시 · 모담 라피아노 삼송직영점">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --gold:#d4af37;
+    --gold-light:#f5dc8f;
+    --gold-deep:#9c7a22;
+    --black:#0a0a0c;
+    --panel:rgba(255,255,255,0.04);
+    --text:#efe7d4;
+    --muted:#b8ab8e;
+    --line:rgba(212,175,55,0.38);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    background:#000 radial-gradient(ellipse at 50% 30%, #1c1810 0%, #050505 70%);
+    display:flex;align-items:center;justify-content:center;
+    overflow:hidden;
+    font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    color:var(--text);
+    -webkit-font-smoothing:antialiased;
+    -webkit-tap-highlight-color:transparent;
+  }
+
+  /* ===== 고정 카드 (390×693) ===== */
+  .stage{width:390px;height:693px;flex:none;transform-origin:center center}
+  .card{
+    position:relative;width:390px;height:693px;overflow:hidden;border-radius:22px;
+    background:
+      radial-gradient(circle at 50% -10%, rgba(212,175,55,0.22) 0%, transparent 55%),
+      radial-gradient(circle at 50% 115%, rgba(212,175,55,0.14) 0%, transparent 50%),
+      linear-gradient(180deg,#141210 0%,#0a0a0c 45%,#0d0b08 100%);
+    box-shadow:0 0 0 1px rgba(212,175,55,0.25),0 30px 80px rgba(0,0,0,0.7);
+    touch-action:none;user-select:none;-webkit-user-select:none;
+  }
+
+  /* 반짝이 */
+  .sparkles{position:absolute;inset:0;pointer-events:none;z-index:0}
+  .sparkles span{
+    position:absolute;width:3px;height:3px;border-radius:50%;
+    background:var(--gold-light);box-shadow:0 0 8px 2px rgba(245,220,143,0.6);
+    opacity:0;animation:twinkle 3.6s ease-in-out infinite;
+  }
+  @keyframes twinkle{0%,100%{opacity:0;transform:scale(.4)}50%{opacity:.9;transform:scale(1)}}
+
+  /* 슬라이드 트랙 */
+  .track{
+    position:relative;z-index:1;display:flex;width:2340px;height:100%;
+    transition:transform .55s cubic-bezier(.22,.8,.24,1);
+  }
+  .track.dragging{transition:none}
+  .slide{
+    position:relative;width:390px;height:693px;flex:none;
+    padding:60px 38px 70px;
+    display:flex;flex-direction:column;justify-content:center;
+    font-size:15px;line-height:1.85;letter-spacing:-0.01em;
+  }
+  .slide::before{
+    content:"";position:absolute;inset:16px;border:1px solid var(--line);border-radius:14px;pointer-events:none;
+  }
+  .slide::after{
+    content:"";position:absolute;inset:22px;border:1px solid rgba(212,175,55,0.12);border-radius:10px;pointer-events:none;
+  }
+
+  /* 공통 텍스트 */
+  .eyebrow{
+    font-family:"Cinzel",serif;font-size:13px;letter-spacing:0.28em;color:var(--gold);
+    text-align:center;margin-bottom:14px;
+  }
+  .title{
+    font-family:"Noto Serif KR",serif;font-weight:700;font-size:26px;line-height:1.45;
+    text-align:center;margin-bottom:26px;
+  }
+  .gold-text{
+    background:linear-gradient(100deg,#b8902e 0%,#f7e19a 30%,#d4af37 55%,#fff1bf 75%,#b8902e 100%);
+    background-size:200% auto;
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:shine 6s linear infinite;
+  }
+  @keyframes shine{to{background-position:200% center}}
+  .divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 auto 26px;color:var(--gold);font-size:13px}
+  .divider::before,.divider::after{content:"";width:56px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .muted{color:var(--muted)}
+  .center{text-align:center}
+
+  /* 버튼 */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;
+    border-radius:999px;padding:14px 26px;border:none;
+    transition:transform .15s ease,box-shadow .2s ease,background .2s ease,color .2s ease;
+    text-decoration:none;
+  }
+  .btn:active{transform:scale(.97)}
+  .btn-gold{
+    color:#16120a;
+    background:linear-gradient(135deg,#f7e19a 0%,#d4af37 45%,#b48a26 100%);
+    box-shadow:0 6px 22px rgba(212,175,55,0.35),inset 0 1px 0 rgba(255,255,255,0.5);
+  }
+  .btn-line{
+    color:var(--gold-light);background:rgba(212,175,55,0.06);
+    border:1px solid var(--line);
+  }
+  .btn-line.selected{background:linear-gradient(135deg,#f7e19a,#d4af37);color:#16120a;border-color:transparent}
+
+  /* ===== 1. 표지 ===== */
+  .cover{align-items:center;text-align:center}
+  .emblem{width:132px;height:132px;margin:0 auto 26px;display:block}
+  .cover .title{font-size:28px;margin-bottom:18px}
+  .cover-date{font-size:15px;color:var(--gold-light);letter-spacing:0.02em;margin-bottom:22px}
+  .cover-copy{font-family:"Noto Serif KR",serif;font-size:15px;color:var(--text);line-height:1.9;margin-bottom:40px}
+  .btn-open{padding:16px 36px;animation:pulse 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 6px 22px rgba(212,175,55,0.35)}50%{box-shadow:0 6px 34px rgba(212,175,55,0.65)}}
+
+  /* ===== 2. 초대 인사 ===== */
+  .greeting p{text-align:center;margin-bottom:16px;word-break:keep-all}
+  .sign{margin-top:18px;text-align:center;font-family:"Noto Serif KR",serif;color:var(--gold-light)}
+  .swipe-hint{
+    position:absolute;left:0;right:0;bottom:46px;text-align:center;font-size:13px;color:var(--muted);
+    animation:hint 2s ease-in-out infinite;
+  }
+  @keyframes hint{0%,100%{transform:translateX(0);opacity:.6}50%{transform:translateX(-8px);opacity:1}}
+
+  /* ===== 3. 프로그램 ===== */
+  .program-list{list-style:none;display:flex;flex-direction:column;gap:14px}
+  .program-list li{
+    display:flex;gap:16px;align-items:flex-start;
+    background:var(--panel);border:1px solid rgba(212,175,55,0.18);border-radius:14px;padding:16px 18px;
+  }
+  .p-num{font-family:"Cinzel",serif;font-size:18px;font-weight:700;color:var(--gold);line-height:1.5;flex:none;width:28px}
+  .p-name{font-weight:700;font-size:15px;color:var(--text);line-height:1.6}
+  .p-desc{font-size:14px;color:var(--muted);line-height:1.65;margin-top:2px}
+
+  /* ===== 4. 참석 회신 ===== */
+  .place-box{
+    background:var(--panel);border:1px solid rgba(212,175,55,0.2);border-radius:14px;
+    padding:18px 20px;margin-bottom:16px;text-align:center;
+  }
+  .place-name{font-family:"Noto Serif KR",serif;font-weight:700;font-size:17px;color:var(--gold-light);margin-bottom:4px}
+  .place-addr{font-size:14px;color:var(--muted);line-height:1.7}
+  .place-time{font-size:15px;margin-top:8px}
+  .row{display:flex;gap:10px}
+  .row .btn{flex:1;padding:13px 10px}
+  .map-row{margin-bottom:26px}
+  .rsvp-q{text-align:center;margin-bottom:12px;font-size:15px}
+  .rsvp-msg{
+    min-height:58px;margin-top:16px;text-align:center;font-size:15px;line-height:1.75;color:var(--gold-light);
+    opacity:0;transform:translateY(6px);transition:opacity .4s ease,transform .4s ease;word-break:keep-all;
+  }
+  .rsvp-msg.show{opacity:1;transform:none}
+
+  /* ===== 5. 행운 스크래치 ===== */
+  .scratch-wrap{position:relative;width:300px;height:170px;margin:0 auto 22px;border-radius:16px;overflow:hidden;
+    border:1px solid rgba(212,175,55,0.45);background:radial-gradient(circle at 50% 30%,#221c10,#0d0b08)}
+  .balls-area{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+  .balls-label{font-family:"Cinzel",serif;font-size:13px;letter-spacing:0.2em;color:var(--gold)}
+  .balls{display:flex;gap:8px}
+  .ball{
+    width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:15px;color:#16120a;
+    background:radial-gradient(circle at 35% 30%,#fff3c4 0%,#e8c35a 40%,#a9811f 100%);
+    box-shadow:0 3px 10px rgba(0,0,0,0.5),inset 0 -2px 4px rgba(0,0,0,0.25);
+  }
+  .scratch-canvas{position:absolute;inset:0;width:300px;height:170px;touch-action:none;cursor:pointer;transition:opacity .6s ease}
+  .scratch-canvas.done{opacity:0;pointer-events:none}
+  .scratch-msg{text-align:center;min-height:54px;color:var(--gold-light);font-size:15px;line-height:1.75;
+    opacity:0;transition:opacity .5s ease}
+  .scratch-msg.show{opacity:1}
+
+  /* ===== 6. 마무리 ===== */
+  .ending{align-items:center;text-align:center}
+  .ending .title{font-size:28px;margin-bottom:22px}
+  .brand{font-family:"Cinzel",serif;font-size:22px;font-weight:700;letter-spacing:0.08em;margin:8px 0 40px}
+  .ending-copy{color:var(--muted);margin-bottom:18px}
+
+  /* 페이지 점 */
+  .dots{position:absolute;left:0;right:0;bottom:30px;z-index:3;display:flex;justify-content:center;gap:8px;
+    opacity:0;pointer-events:none;transition:opacity .4s ease}
+  .card.opened .dots{opacity:1;pointer-events:auto}
+  .dot{width:7px;height:7px;border-radius:50%;background:rgba(212,175,55,0.3);border:none;cursor:pointer;padding:0;
+    transition:width .3s ease,background .3s ease}
+  .dot.active{width:22px;border-radius:4px;background:var(--gold)}
+
+  /* 토스트 */
+  .toast{position:absolute;left:50%;bottom:70px;z-index:5;transform:translate(-50%,10px);
+    background:rgba(20,17,10,0.95);border:1px solid var(--line);color:var(--gold-light);
+    font-size:14px;padding:10px 18px;border-radius:999px;white-space:nowrap;
+    opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* 금가루 폭죽 */
+  .burst{position:absolute;width:6px;height:6px;border-radius:50%;pointer-events:none;z-index:4;
+    background:var(--gold-light);box-shadow:0 0 6px rgba(245,220,143,0.8);animation:burst 1s ease-out forwards}
+  @keyframes burst{to{transform:translate(var(--tx),var(--ty)) scale(.2);opacity:0}}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <div class="card" id="card">
+    <div class="sparkles" id="sparkles"></div>
+
+    <div class="track" id="track">
+
+      <!-- 1. 표지 -->
+      <section class="slide cover" aria-label="표지">
+        <svg class="emblem" viewBox="0 0 132 132" aria-hidden="true">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f7e19a"/>
+              <stop offset=".5" stop-color="#d4af37"/>
+              <stop offset="1" stop-color="#9c7a22"/>
+            </linearGradient>
+          </defs>
+          <circle cx="66" cy="66" r="62" fill="none" stroke="url(#g1)" stroke-width="1.5"/>
+          <circle cx="66" cy="66" r="54" fill="none" stroke="url(#g1)" stroke-width="0.8" stroke-dasharray="2 5"/>
+          <text x="66" y="58" text-anchor="middle" font-family="Cinzel, serif" font-size="11" letter-spacing="3" fill="url(#g1)">YEAR END</text>
+          <text x="66" y="82" text-anchor="middle" font-family="Cinzel, serif" font-size="24" font-weight="700" fill="url(#g1)">2026</text>
+          <path d="M44 94 L88 94" stroke="url(#g1)" stroke-width="0.8"/>
+          <path d="M66 18 l3 6 -3 6 -3 -6z" fill="url(#g1)"/>
+          <path d="M66 102 l3 6 -3 6 -3 -6z" fill="url(#g1)"/>
+        </svg>
+        <p class="eyebrow">YEAR-END PARTY</p>
+        <h1 class="title"><span class="gold-text">2026 LG헬로비전<br>송년회</span></h1>
+        <p class="cover-date">2026. 12. 17 (목) 오후 6시</p>
+        <p class="cover-copy">한 해의 수고에 건배를,<br>다가올 2027년에 설렘을</p>
+        <button class="btn btn-gold btn-open" id="openBtn" type="button">✦ 초대장 열기</button>
+      </section>
+
+      <!-- 2. 초대 인사 -->
+      <section class="slide greeting" aria-label="초대 인사">
+        <p class="eyebrow">INVITATION</p>
+        <h2 class="title"><span class="gold-text">소중한 여러분을<br>초대합니다</span></h2>
+        <div class="divider">✦</div>
+        <p>올 한 해, 각자의 자리에서 최선을 다해 주신<br>여러분께 진심으로 감사드립니다.</p>
+        <p>함께 웃고 함께 고민했던 순간들이 모여<br>오늘의 LG헬로비전을 만들었습니다.</p>
+        <p>따뜻한 저녁과 함께 한 해를 마무리하고<br>2027년의 이야기를 나누는 자리에<br>꼭 함께해 주세요.</p>
+        <p class="sign">LG헬로비전 드림</p>
+        <p class="swipe-hint">← 밀어서 다음 장 보기</p>
+      </section>
+
+      <!-- 3. 프로그램 -->
+      <section class="slide" aria-label="프로그램">
+        <p class="eyebrow">PROGRAM</p>
+        <h2 class="title"><span class="gold-text">오늘의 프로그램</span></h2>
+        <ul class="program-list">
+          <li><span class="p-num">01</span><div><p class="p-name">개회 및 만찬</p><p class="p-desc">개회 인사와 함께 즐기는 따뜻한 저녁 식사</p></div></li>
+          <li><span class="p-num">02</span><div><p class="p-name">올해의 팀원 시상</p><p class="p-desc">한 해를 빛낸 동료에게 보내는 큰 박수</p></div></li>
+          <li><span class="p-num">03</span><div><p class="p-name">행운 이벤트</p><p class="p-desc">준비된 선물의 주인공은 과연 누구일까요?</p></div></li>
+          <li><span class="p-num">04</span><div><p class="p-name">2027 새해 다짐</p><p class="p-desc">서로의 새해 목표를 나누며 함께 응원하는 시간</p></div></li>
+        </ul>
+      </section>
+
+      <!-- 4. 참석 회신 -->
+      <section class="slide" aria-label="참석 회신">
+        <p class="eyebrow">RSVP</p>
+        <h2 class="title"><span class="gold-text">참석 회신</span></h2>
+        <div class="place-box">
+          <p class="place-name">모담 라피아노 삼송직영점</p>
+          <p class="place-addr">경기 고양시 덕양구 오금3로 9</p>
+          <p class="place-time">2026년 12월 17일(목) 오후 6시</p>
+        </div>
+        <div class="row map-row">
+          <a class="btn btn-line" id="naverBtn" target="_blank" rel="noopener">네이버지도</a>
+          <a class="btn btn-line" id="kakaoBtn" target="_blank" rel="noopener">카카오맵</a>
+        </div>
+        <p class="rsvp-q">함께해 주실 수 있나요?</p>
+        <div class="row">
+          <button class="btn btn-line rsvp-btn" data-answer="yes" type="button">참석할게요</button>
+          <button class="btn btn-line rsvp-btn" data-answer="no" type="button">다음에 함께해요</button>
+        </div>
+        <p class="rsvp-msg" id="rsvpMsg"></p>
+      </section>
+
+      <!-- 5. 행운 스크래치 -->
+      <section class="slide" aria-label="행운 스크래치">
+        <p class="eyebrow">LUCKY SCRATCH</p>
+        <h2 class="title"><span class="gold-text">행운 스크래치</span></h2>
+        <p class="center muted" style="margin-bottom:22px">금빛 카드를 손가락으로 문질러<br>나만의 2027 행운 번호를 확인하세요.</p>
+        <div class="scratch-wrap" id="scratchWrap">
+          <div class="balls-area">
+            <p class="balls-label">2027 LUCKY NUMBERS</p>
+            <div class="balls" id="balls"></div>
+          </div>
+          <canvas class="scratch-canvas" id="scratch"></canvas>
+        </div>
+        <p class="scratch-msg" id="scratchMsg">2027년, 이 번호처럼<br>반짝이는 행운이 가득하길 바랍니다!</p>
+      </section>
+
+      <!-- 6. 마무리 -->
+      <section class="slide ending" aria-label="마무리">
+        <p class="eyebrow">SEE YOU THERE</p>
+        <div class="divider">✦</div>
+        <h2 class="title"><span class="gold-text">2027년에도<br>함께 달려가요!</span></h2>
+        <p class="ending-copy">12월 17일, 반짝이는 자리에서 만나요.</p>
+        <p class="brand gold-text">LG HelloVision</p>
+        <button class="btn btn-gold" id="shareBtn" type="button">초대장 공유</button>
+      </section>
+
+    </div>
+
+    <div class="dots" id="dots"></div>
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var SLIDE_W = 390, SLIDE_H = 693;
+  var stage = document.getElementById("stage");
+  var card = document.getElementById("card");
+  var track = document.getElementById("track");
+  var slides = track.querySelectorAll(".slide");
+  var total = slides.length;
+  var dotsBox = document.getElementById("dots");
+  var idx = 0, opened = false, scale = 1;
+
+  /* ---------- 화면 크기에 맞춰 카드 축소 (원본 비율 유지) ---------- */
+  function fit(){
+    scale = Math.min(1, (window.innerWidth - 16) / SLIDE_W, (window.innerHeight - 16) / SLIDE_H);
+    stage.style.transform = "scale(" + scale + ")";
+  }
+  window.addEventListener("resize", fit);
+  fit();
+
+  /* ---------- 반짝이 ---------- */
+  var sp = document.getElementById("sparkles");
+  for (var i = 0; i < 22; i++){
+    var s = document.createElement("span");
+    s.style.left = (Math.random() * 100) + "%";
+    s.style.top = (Math.random() * 100) + "%";
+    s.style.animationDelay = (Math.random() * 3.6) + "s";
+    s.style.animationDuration = (2.6 + Math.random() * 2.4) + "s";
+    sp.appendChild(s);
+  }
+
+  /* ---------- 페이지 점 ---------- */
+  for (var d = 0; d < total; d++){
+    var b = document.createElement("button");
+    b.className = "dot";
+    b.type = "button";
+    b.setAttribute("aria-label", (d + 1) + "번째 장");
+    (function(n){ b.addEventListener("click", function(){ go(n); }); })(d);
+    dotsBox.appendChild(b);
+  }
+  var dots = dotsBox.querySelectorAll(".dot");
+
+  function go(n){
+    if (!opened) n = 0;
+    idx = Math.max(0, Math.min(total - 1, n));
+    track.style.transform = "translateX(" + (-idx * SLIDE_W) + "px)";
+    for (var k = 0; k < dots.length; k++) dots[k].classList.toggle("active", k === idx);
+    for (var j = 0; j < slides.length; j++) slides[j].setAttribute("aria-hidden", j === idx ? "false" : "true");
+  }
+  go(0);
+
+  /* ---------- 초대장 열기 ---------- */
+  document.getElementById("openBtn").addEventListener("click", function(e){
+    opened = true;
+    card.classList.add("opened");
+    goldBurst(e.clientX, e.clientY);
+    go(1);
+  });
+
+  /* ---------- 스와이프 ---------- */
+  var sx = 0, sy = 0, dx = 0, dragging = false, decided = false, horizontal = false, justDragged = false;
+
+  card.addEventListener("pointerdown", function(e){
+    if (!opened) return;
+    if (e.target.closest(".scratch-canvas")) return;
+    sx = e.clientX; sy = e.clientY; dx = 0;
+    dragging = true; decided = false; horizontal = false;
+  });
+
+  window.addEventListener("pointermove", function(e){
+    if (!dragging) return;
+    var mx = (e.clientX - sx) / scale;
+    var my = (e.clientY - sy) / scale;
+    if (!decided){
+      if (Math.abs(mx) > 8 || Math.abs(my) > 8){
+        decided = true;
+        horizontal = Math.abs(mx) > Math.abs(my);
+      } else return;
+    }
+    if (!horizontal) return;
+    dx = mx;
+    var edge = (idx === 0 && dx > 0) || (idx === total - 1 && dx < 0);
+    var off = -idx * SLIDE_W + (edge ? dx * 0.3 : dx);
+    track.classList.add("dragging");
+    track.style.transform = "translateX(" + off + "px)";
+  });
+
+  function endDrag(){
+    if (!dragging) return;
+    dragging = false;
+    track.classList.remove("dragging");
+    if (horizontal){
+      justDragged = true;
+      setTimeout(function(){ justDragged = false; }, 60);
+      if (dx < -60) go(idx + 1);
+      else if (dx > 60) go(idx - 1);
+      else go(idx);
+    }
+  }
+  window.addEventListener("pointerup", endDrag);
+  window.addEventListener("pointercancel", endDrag);
+
+  /* 드래그 직후 버튼이 눌리는 것 방지 */
+  card.addEventListener("click", function(e){
+    if (justDragged){ e.preventDefault(); e.stopPropagation(); }
+  }, true);
+
+  /* 키보드 */
+  window.addEventListener("keydown", function(e){
+    if (!opened) return;
+    if (e.key === "ArrowRight") go(idx + 1);
+    if (e.key === "ArrowLeft") go(idx - 1);
+  });
+
+  /* ---------- 지도 버튼 ---------- */
+  var placeQuery = encodeURIComponent("모담 라피아노 삼송직영점");
+  document.getElementById("naverBtn").href = "https://map.naver.com/p/search/" + placeQuery;
+  document.getElementById("kakaoBtn").href = "https://map.kakao.com/link/search/" + placeQuery;
+
+  /* ---------- 참석 회신 ---------- */
+  var rsvpMsg = document.getElementById("rsvpMsg");
+  var rsvpBtns = document.querySelectorAll(".rsvp-btn");
+  var MESSAGES = {
+    yes: "참석 회신 감사합니다! 🥂<br>12월 17일, 반짝이는 자리에서 뵙겠습니다.",
+    no: "아쉽지만 마음만은 함께해요.<br>2027년에도 늘 응원하겠습니다!"
+  };
+  function setAnswer(ans, fromClick, ev){
+    for (var r = 0; r < rsvpBtns.length; r++){
+      rsvpBtns[r].classList.toggle("selected", rsvpBtns[r].getAttribute("data-answer") === ans);
+    }
+    rsvpMsg.classList.remove("show");
+    setTimeout(function(){
+      rsvpMsg.innerHTML = MESSAGES[ans];
+      rsvpMsg.classList.add("show");
+    }, 80);
+    if (fromClick && ans === "yes" && ev) goldBurst(ev.clientX, ev.clientY);
+    try { localStorage.setItem("lghv2026_rsvp", ans); } catch (err) {}
+  }
+  for (var r = 0; r < rsvpBtns.length; r++){
+    rsvpBtns[r].addEventListener("click", function(e){
+      setAnswer(this.getAttribute("data-answer"), true, e);
+    });
+  }
+  try {
+    var saved = localStorage.getItem("lghv2026_rsvp");
+    if (saved === "yes" || saved === "no") setAnswer(saved, false);
+  } catch (err) {}
+
+  /* ---------- 행운 번호 (1~45 중 중복 없이 6개) ---------- */
+  function luckyNumbers(){
+    var pool = [];
+    for (var n = 1; n <= 45; n++) pool.push(n);
+    for (var i = pool.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = pool[i]; pool[i] = pool[j]; pool[j] = t;
+    }
+    return pool.slice(0, 6).sort(function(a, b){ return a - b; });
+  }
+  var ballsBox = document.getElementById("balls");
+  luckyNumbers().forEach(function(num){
+    var el = document.createElement("div");
+    el.className = "ball";
+    el.textContent = num;
+    ballsBox.appendChild(el);
+  });
+
+  /* ---------- 스크래치 ---------- */
+  var cv = document.getElementById("scratch");
+  var ctx = cv.getContext("2d");
+  var CW = 300, CH = 170;
+  var dpr = window.devicePixelRatio || 1;
+  cv.width = CW * dpr; cv.height = CH * dpr;
+  ctx.scale(dpr, dpr);
+
+  function paintFoil(){
+    var g = ctx.createLinearGradient(0, 0, CW, CH);
+    g.addColorStop(0, "#9c7a22");
+    g.addColorStop(0.3, "#f3d98b");
+    g.addColorStop(0.55, "#c9a233");
+    g.addColorStop(0.8, "#f7e5a8");
+    g.addColorStop(1, "#a8842a");
+    ctx.fillStyle = g;
+    ctx.fillRect(0, 0, CW, CH);
+    for (var i = 0; i < 260; i++){
+      ctx.fillStyle = "rgba(255,255,255," + (Math.random() * 0.35) + ")";
+      ctx.fillRect(Math.random() * CW, Math.random() * CH, 1.5, 1.5);
+    }
+    ctx.fillStyle = "rgba(40,30,8,0.85)";
+    ctx.font = "700 15px Pretendard, sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("✦ 여기를 문질러 보세요 ✦", CW / 2, CH / 2);
+  }
+  paintFoil();
+
+  var scratching = false, last = null, moves = 0, revealed = false;
+  function pos(e){
+    var rect = cv.getBoundingClientRect();
+    return { x: (e.clientX - rect.left) / rect.width * CW, y: (e.clientY - rect.top) / rect.height * CH };
+  }
+  function scratchTo(p){
+    ctx.globalCompositeOperation = "destination-out";
+    ctx.lineWidth = 34;
+    ctx.lineCap = "round";
+    ctx.lineJoin = "round";
+    ctx.beginPath();
+    ctx.moveTo(last ? last.x : p.x, last ? last.y : p.y);
+    ctx.lineTo(p.x + 0.01, p.y + 0.01);
+    ctx.stroke();
+    ctx.globalCompositeOperation = "source-over";
+    last = p;
+  }
+  function clearedRatio(){
+    var data = ctx.getImageData(0, 0, cv.width, cv.height).data;
+    var clear = 0, count = 0;
+    for (var i = 3; i < data.length; i += 4 * 24){
+      count++;
+      if (data[i] === 0) clear++;
+    }
+    return count ? clear / count : 0;
+  }
+  function reveal(){
+    if (revealed) return;
+    revealed = true;
+    cv.classList.add("done");
+    document.getElementById("scratchMsg").classList.add("show");
+    var rect = cv.getBoundingClientRect();
+    goldBurst(rect.left + rect.width / 2, rect.top + rect.height / 2);
+  }
+  cv.addEventListener("pointerdown", function(e){
+    if (revealed) return;
+    e.stopPropagation();
+    scratching = true;
+    last = null;
+    try { cv.setPointerCapture(e.pointerId); } catch (err) {}
+    scratchTo(pos(e));
+  });
+  cv.addEventListener("pointermove", function(e){
+    if (!scratching) return;
+    e.stopPropagation();
+    scratchTo(pos(e));
+    if (++moves % 8 === 0 && clearedRatio() > 0.5) reveal();
+  });
+  function stopScratch(){
+    if (!scratching) return;
+    scratching = false;
+    last = null;
+    if (clearedRatio() > 0.5) reveal();
+  }
+  cv.addEventListener("pointerup", stopScratch);
+  cv.addEventListener("pointercancel", stopScratch);
+
+  /* ---------- 공유 ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) {}
+    document.body.removeChild(ta);
+    toast(ok ? "초대장 링크가 복사되었습니다" : "주소창의 링크를 복사해 공유해 주세요");
+  }
+  document.getElementById("shareBtn").addEventListener("click", function(){
+    var url = location.href;
+    var data = {
+      title: "2026 LG헬로비전 송년회 초대장",
+      text: "12월 17일(목) 오후 6시, 모담 라피아노 삼송직영점에서 만나요!",
+      url: url
+    };
+    if (navigator.share){
+      navigator.share(data).catch(function(){});
+    } else if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url)
+        .then(function(){ toast("초대장 링크가 복사되었습니다"); })
+        .catch(function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  /* ---------- 금가루 효과 ---------- */
+  function goldBurst(cx, cy){
+    var rect = card.getBoundingClientRect();
+    var x = (cx - rect.left) / scale;
+    var y = (cy - rect.top) / scale;
+    for (var i = 0; i < 18; i++){
+      var p = document.createElement("span");
+      p.className = "burst";
+      var ang = Math.random() * Math.PI * 2;
+      var dist = 40 + Math.random() * 70;
+      p.style.left = x + "px";
+      p.style.top = y + "px";
+      p.style.setProperty("--tx", Math.cos(ang) * dist + "px");
+      p.style.setProperty("--ty", Math.sin(ang) * dist + "px");
+      card.appendChild(p);
+      (function(el){ setTimeout(function(){ el.remove(); }, 1000); })(p);
+    }
+  }
+})();
+</script>
+</body>
+</html>
